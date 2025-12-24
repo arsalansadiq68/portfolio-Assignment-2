@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Brooklyn – UI/UX Designer</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: "#8B5CF6",
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body id="top" class="bg-[#f5f6f8] text-gray-900 scroll-smooth">
+
+
+<!-- ================= NAVBAR ================= -->
+<header class="sticky top-0 z-50 bg-[#f3f4f6] border-b">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+
+    <!-- Logo -->
+    <div class="flex items-center gap-3">
+      <div class="w-10 h-10 rounded-full bg-primary text-white flex items-center justify-center font-bold">
+        B
+      </div>
+      <span class="text-xl font-semibold">Brooklyn</span>
+    </div>
+
+    <!-- Nav Links -->
+    <nav class="hidden md:flex items-center gap-8 font-medium">
+      <a href="#home" class="px-4 py-2 rounded-md bg-primary text-white">Home</a>
+      <a href="#about" class="hover:text-primary">About</a>
+      <a href="#process" class="hover:text-primary">Process</a>
+      <a href="#portfolio" class="hover:text-primary">Portfolio</a>
+      <a href="#blog" class="hover:text-primary">Blog</a>
+      <a href="#services" class="hover:text-primary">Services</a>
+    </nav>
+
+    <!-- Contact Button -->
+    <a href="#contact" class="bg-primary text-white px-5 py-2 rounded-md shadow">
+      Contact
+    </a>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section id="home" class="relative">
+  <div class="absolute inset-0 bg-gradient-to-r from-[#f7f0ff] to-white"></div>
+
+  <div class="relative max-w-7xl mx-auto px-6 py-28 grid md:grid-cols-2 items-center gap-16">
+
+    <!-- Text -->
+    <div>
+      <h1 class="text-5xl font-bold leading-tight mb-6">
+        Hello, I’m <br>
+        <span class="text-gray-900">Brooklyn Gilbert</span>
+      </h1>
+
+      <p class="text-gray-600 max-w-lg mb-8">
+        I'm a Freelance UI/UX Designer and Developer based in London, England.
+        I strive to build immersive and beautiful web applications through
+        carefully crafted code and user-centric design.
+      </p>
+
+      <a href="#contact" class="inline-block bg-primary text-white px-6 py-3 rounded-md shadow">
+        Say Hello!
+      </a>
+    </div>
+
+    <!-- Image -->
+    <div class="flex justify-end">
+      <img src="img 1.png"
+           class="w-[420px] rounded-3xl shadow-2xl">
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about" class="bg-white py-28">
+  <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-20 items-center">
+
+    <!-- Image + Social -->
+    <div class="relative">
+      <img src="img 1.png"
+           class="w-[380px] rounded-3xl shadow-xl mx-auto">
+
+      <div class="absolute bottom-[-30px] left-1/2 -translate-x-1/2 bg-white px-6 py-3 rounded-xl shadow flex gap-5">
+        <span class="text-primary font-bold">f</span>
+        <span class="text-primary font-bold">◎</span>
+        <span class="text-primary font-bold">in</span>
+        <span class="text-primary font-bold">Be</span>
+      </div>
+    </div>
+
+    <!-- Text -->
+    <div>
+      <h2 class="text-4xl font-bold mb-6">
+        I am Professional User <br> Experience Designer
+      </h2>
+
+      <p class="text-gray-600 mb-6">
+        I design and develop services for customers specializing in creating stylish,
+        modern websites, web services and online stores. My passion is to design
+        digital user experiences.
+      </p>
+
+      <p class="text-gray-600 mb-8">
+        I design and develop services for customers specializing creating stylish,
+        modern websites and web services.
+      </p>
+
+      <div class="flex gap-4">
+        <a href="#portfolio" class="bg-primary text-white px-6 py-3 rounded-md shadow">
+          My Projects
+        </a>
+        <a href="#" class="border px-6 py-3 rounded-md">
+          Download CV
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= PROCESS ================= -->
+<section id="process" class="bg-[#f5f6f8] py-28">
+  <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-20">
+
+    <!-- Left Text -->
+    <div>
+      <h2 class="text-4xl font-bold mb-6">Work Process</h2>
+
+      <p class="text-gray-600 mb-4">
+        Driven by design and powered by code, I create digital interfaces
+        that feel intuitive and perform seamlessly.
+      </p>
+
+      <p class="text-gray-600">
+        Every layout, animation, and component is crafted with intention —
+        merging usability with visual clarity.
+      </p>
+    </div>
+
+    <!-- Cards -->
+    <div class="grid sm:grid-cols-2 gap-8">
+
+      <div class="bg-white p-8 rounded-2xl shadow">
+        <div class="w-12 h-12 bg-purple-100 text-primary flex items-center justify-center rounded-xl mb-4">
+          📅
+        </div>
+        <h3 class="font-semibold text-lg mb-2">1. Research</h3>
+        <p class="text-gray-600">
+          Design meets function in every pixel.
+        </p>
+      </div>
+
+      <div class="bg-white p-8 rounded-2xl shadow">
+        <div class="w-12 h-12 bg-purple-100 text-primary flex items-center justify-center rounded-xl mb-4">
+          📊
+        </div>
+        <h3 class="font-semibold text-lg mb-2">2. Analyze</h3>
+        <p class="text-gray-600">
+          Crafting clean, thoughtful interfaces.
+        </p>
+      </div>
+
+      <div class="bg-white p-8 rounded-2xl shadow">
+        <div class="w-12 h-12 bg-purple-100 text-primary flex items-center justify-center rounded-xl mb-4">
+          ✏️
+        </div>
+        <h3 class="font-semibold text-lg mb-2">3. Design</h3>
+        <p class="text-gray-600">
+          Seamless digital experiences with precision.
+        </p>
+      </div>
+
+      <div class="bg-white p-8 rounded-2xl shadow">
+        <div class="w-12 h-12 bg-purple-100 text-primary flex items-center justify-center rounded-xl mb-4">
+          🚀
+        </div>
+        <h3 class="font-semibold text-lg mb-2">4. Launch</h3>
+        <p class="text-gray-600">
+          Products that are polished and ready.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ================= PORTFOLIO ================= -->
+<section id="portfolio" class="bg-white py-24">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <div class="text-center mb-16">
+      <h2 class="text-4xl font-bold mb-4">Portfolio</h2>
+      <p class="text-gray-500 max-w-xl mx-auto">
+        Here's a selection of my recent work, showcasing clean UI and strong UX.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8">
+
+      <!-- Card -->
+      <div class="bg-white rounded-2xl shadow overflow-hidden">
+        <div class="h-56">
+          <img src="card-1.png"
+               class="w-full h-full object-cover">
+        </div>
+        <div class="p-6">
+          <span class="text-sm text-purple-600 font-medium">UI-UX DESIGN</span>
+          <h3 class="text-lg font-semibold mt-2">Product Admin Dashboard</h3>
+          <p>I focus on crafting smooth, responsive interfaces that balance 
+            aesthetic appeal with practical functionality.</p>
+            <button class="border px-4 py-2 text-sm font-medium">
+            Case Study →
+          </button>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-2xl shadow overflow-hidden">
+        <div class="h-56">
+          <img src="card-2.png"
+               class="w-full h-full object-cover">
+        </div>
+        <div class="p-6">
+          <span class="text-sm text-purple-600 font-medium">UI-UX DESIGN</span>
+          <h3 class="text-lg font-semibold mt-2">Modern Web Interface</h3>
+           <p>I focus on crafting smooth, responsive interfaces that balance 
+            aesthetic appeal with practical functionality.</p>
+            <button class="border px-4 py-2 text-sm font-medium">
+            Case Study →
+          </button>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-2xl shadow overflow-hidden">
+        <div class="h-56">
+          <img src="card-3.png"
+               class="w-full h-full object-cover">
+        </div>
+        <div class="p-6">
+          <span class="text-sm text-purple-600 font-medium">UI-UX DESIGN</span>
+          <h3 class="text-lg font-semibold mt-2">Creative Workspace</h3>
+           <p>I focus on crafting smooth, responsive interfaces that balance 
+            aesthetic appeal with practical functionality.</p>
+            <button class="border px-4 py-2 text-sm font-medium">
+            Case Study →
+          </button>
+        </div> 
+      </div>
+
+
+
+
+      <div class="bg-white rounded-2xl shadow overflow-hidden">
+        <div class="h-56">
+          <img src="card-4.png"
+               class="w-full h-full object-cover">
+        </div>
+        <div class="p-6">
+          <span class="text-sm text-purple-600 font-medium">UI-UX DESIGN</span>
+          <h3 class="text-lg font-semibold mt-2">Creative Workspace</h3>
+           <p>I focus on crafting smooth, responsive interfaces that balance 
+            aesthetic appeal with practical functionality.</p>
+            <button class="border px-4 py-2 text-sm font-medium">
+            Case Study →
+          </button>
+        </div> 
+      </div>
+
+
+
+
+      
+      <div class="bg-white rounded-2xl shadow overflow-hidden">
+        <div class="h-56">
+          <img src="card-5.png"
+               class="w-full h-full object-cover">
+        </div>
+        <div class="p-6">
+          <span class="text-sm text-purple-600 font-medium">UI-UX DESIGN</span>
+          <h3 class="text-lg font-semibold mt-2">Creative Workspace</h3>
+           <p>I focus on crafting smooth, responsive interfaces that balance 
+            aesthetic appeal with practical functionality.</p>
+            <button class="border px-4 py-2 text-sm font-medium">
+            Case Study →
+          </button>
+        </div> 
+      </div>
+
+
+
+
+      
+      <div class="bg-white rounded-2xl shadow overflow-hidden">
+        <div class="h-56">
+          <img src="card-6.png"
+               class="w-full h-full object-cover">
+        </div>
+        <div class="p-6">
+          <span class="text-sm text-purple-600 font-medium">UI-UX DESIGN</span>
+          <h3 class="text-lg font-semibold mt-2">Creative Workspace</h3>
+           <p>I focus on crafting smooth, responsive interfaces that balance 
+            aesthetic appeal with practical functionality.</p>
+            <button class="border px-4 py-2 text-sm font-medium">
+            Case Study →
+          </button>
+        </div> 
+      </div>
+
+
+    </div>
+  </div>
+
+
+<!-- More Projects Button -->
+<div class="flex justify-center mt-16">
+  <a href="#contact"
+     class="bg-purple-600 text-white px-8 py-3 rounded-md shadow">
+    More Projects
+  </a>
+</div>
+
+</section>
+
+
+ 
+<!-- ================= CTA SECTION ================= -->
+<section class="bg-gradient-to-br from-slate-900 to-slate-800 py-28 text-center text-white relative">
+<h2 class="text-4xl md:text-5xl font-bold leading-tight mb-6">
+Do you have a Project Idea?<br />Let’s discuss your project!
+</h2>
+<p class="max-w-2xl mx-auto text-gray-300 mb-10">
+I'm always open to discussing new projects and creative ideas.
+Let's connect and build something amazing together.
+</p>
+<a href="#contact" class="inline-flex items-center gap-2 bg-purple-600 hover:bg-purple-700 transition px-8 py-4 rounded-lg font-semibold">
+Let’s work Together →
+</a>
+
+
+
+
+<!-- ================= BLOG ================= -->
+<section id="blog" class="bg-white py-24">
+  <div class="max-w-7xl mx-auto px-6">
+    <h2 class="text-4xl font-bold text-center mb-14">Blog</h2>
+
+    <div class="grid md:grid-cols-4 gap-6">
+      <!-- Blog Card -->
+      <div class="card overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470" class="h-48 w-full object-cover">
+        <div class="p-5">
+          <p class="text-sm text-gray-400 mb-2">22 Oct, 2020</p>
+          <h3 class="font-semibold">Engaging UI Design</h3>
+        </div>
+      </div>
+
+      <div class="card overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429" class="h-48 w-full object-cover">
+        <div class="p-5"><h3 class="font-semibold">Dashboard Layouts</h3></div>
+      </div>
+
+      <div class="card overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7" class="h-48 w-full object-cover">
+        <div class="p-5"><h3 class="font-semibold">Visualizing Data</h3></div>
+      </div>
+
+      <div class="card overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7" class="h-48 w-full object-cover">
+        <div class="p-5"><h3 class="font-semibold">Responsive Design</h3></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- ================= HAPPY CLIENTS ================= -->
+<section class="bg-white py-24 text-center">
+  <h2 class="text-4xl font-bold mb-4">Happy Clients</h2>
+  <p class="text-gray-500 mb-14 max-w-xl mx-auto">
+    I've worked with startups to global brands.
+  </p>
+
+  <div class="flex flex-wrap justify-center gap-14 opacity-70 text-2xl font-semibold">
+    <span>Google</span>
+    <span>Dribbble</span>
+    <span>LinkedIn</span>
+    <span>Amazon</span>
+    <span>Medium</span>
+    <span>Spotify</span>
+  </div>
+</section>
+
+
+<!-- ================= TESTIMONIAL ================= -->
+<section class="bg-gray-50 py-24 text-center">
+  <h2 class="text-4xl font-bold mb-6">Testimonial</h2>
+
+  <p class="max-w-3xl mx-auto text-lg mb-8">
+    “From consultation to delivery, everything was handled professionally.”
+  </p>
+
+  <p class="font-semibold">Esther Howard</p>
+  <p class="text-gray-500">Managing Director, ABC Company</p>
+</section>
+
+
+
+  <!-- ================= CONTACT ================= -->
+  <section id="contact" class="bg-white py-28">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-20 items-start">
+
+      <!-- Left Info -->
+      <div>
+        <h2 class="text-4xl font-bold mb-6">Let’s discuss your Project</h2>
+        <p class="text-gray-500 max-w-md mb-12">
+          I'm available for freelance work. Drop me a line if you have a project you think I'd be a good fit for.
+        </p>
+
+        <div class="space-y-8">
+          <div class="flex items-start gap-4">
+            <div class="w-10 h-10 bg-purple-100 text-purple-600 flex items-center justify-center rounded-lg">📍</div>
+            <div>
+              <p class="font-semibold">Address:</p>
+              <p class="text-gray-600">New Mexico, 31134</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-4">
+            <div class="w-10 h-10 bg-purple-100 text-purple-600 flex items-center justify-center rounded-lg">✉️</div>
+            <div>
+              <p class="font-semibold">My Email:</p>
+              <p class="text-gray-600">mymail@mail.com</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-4">
+            <div class="w-10 h-10 bg-purple-100 text-purple-600 flex items-center justify-center rounded-lg">📞</div>
+            <div>
+              <p class="font-semibold">Call Me Now:</p>
+              <p class="text-gray-600">00-123 00000</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Form -->
+      <form class="space-y-10">
+        <p class="text-gray-500 mb-4">
+          I'm always open to discussing product design work or partnership opportunities.
+        </p>
+
+        <input type="text" placeholder="Name*" class="w-full border-b border-gray-300 py-3 outline-none focus:border-purple-600" />
+        <input type="email" placeholder="Email*" class="w-full border-b border-gray-300 py-3 outline-none focus:border-purple-600" />
+        <input type="text" placeholder="Location*" class="w-full border-b border-gray-300 py-3 outline-none focus:border-purple-600" />
+
+        <div class="grid grid-cols-2 gap-6">
+          <input type="text" placeholder="Budget*" class="w-full border-b border-gray-300 py-3 outline-none focus:border-purple-600" />
+          <input type="text" placeholder="Subject*" class="w-full border-b border-gray-300 py-3 outline-none focus:border-purple-600" />
+        </div>
+
+        <textarea placeholder="Message*" rows="4" class="w-full border-b border-gray-300 py-3 outline-none focus:border-purple-600"></textarea>
+
+        <button class="inline-flex items-center gap-2 bg-purple-600 hover:bg-purple-700 transition text-white px-10 py-4 rounded-lg font-semibold">
+          Submit →
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="bg-slate-900 text-white py-14">
+    <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-8">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 bg-purple-600 rounded-full flex items-center justify-center font-bold">B</div>
+        <span class="text-xl font-semibold">Brooklyn</span>
+      </div>
+
+      <nav class="flex gap-8 text-sm">
+        <a href="#" class="hover:text-purple-400">Home</a>
+        <a href="#" class="hover:text-purple-400">About</a>
+        <a href="#" class="hover:text-purple-400">Process</a>
+        <a href="#" class="hover:text-purple-400">Portfolio</a>
+        <a href="#" class="hover:text-purple-400">Blog</a>
+        <a href="#" class="hover:text-purple-400">Services</a>
+        <a href="#" class="hover:text-purple-400">Contact</a>
+      </nav>
+
+      <span class="text-sm text-gray-400">Copyright © 2025 Picto.</span>
+    </div>
+
+    <p class="text-center text-sm text-gray-400 mt-8">
+      Developed with ❤️ by <span class="text-white">ThemeWagon</span>
+    </p>
+  </footer>
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- ================= ACTIVE NAV SCRIPT ================= -->
+<script>
+  const sections = document.querySelectorAll("section[id]");
+  const navLinks = document.querySelectorAll(".nav-link");
+
+  window.addEventListener("scroll", () => {
+    let current = "";
+
+    sections.forEach(section => {
+      const sectionTop = section.offsetTop - 120;
+      if (pageYOffset >= sectionTop) current = section.getAttribute("id");
+    });
+
+    navLinks.forEach(link => {
+      link.classList.remove("active");
+      if (link.getAttribute("href") === "#" + current) {
+        link.classList.add("active");
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
+<!-- ================= FOOTER ================= -->
+<footer class="bg-slate-900 text-white py-10">
+  <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6">
+    <span>© 2025 Brooklyn. All rights reserved.</span>
+
+    <div class="flex gap-6 text-sm">
+      <a href="#home" class="hover:text-purple-400">Home</a>
+      <a href="#about" class="hover:text-purple-400">About</a>
+      <a href="#portfolio" class="hover:text-purple-400">Portfolio</a>
+      <a href="#blog" class="hover:text-purple-400">Blog</a>
+      <a href="#contact" class="hover:text-purple-400">Contact</a>
+    </div>
+  </div>
+</footer>
+
